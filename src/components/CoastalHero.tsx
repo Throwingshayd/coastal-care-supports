@@ -73,10 +73,10 @@ export function CoastalHero() {
           Coastal Care Supports
         </h1>
         <p className="hero-lead">
-          Hi, I’m Harry — helping people stay active, connected, and involved in
-          community life, on their terms. Support that feels like family.
+          Helping people stay active, connected, and involved in community life
+          — on their terms. Support that feels like family.
         </p>
-        <ul className="hero-contact" aria-label="Contact Harry">
+        <ul className="hero-contact" aria-label="Contact">
           <li>
             <a href="tel:+61473907867">0473 907 867</a>
           </li>
@@ -88,13 +88,13 @@ export function CoastalHero() {
         </ul>
         <div className="cta-group hero-cta">
           <a href="tel:+61473907867" className="btn btn-primary">
-            Call Harry
+            Call 0473 907 867
           </a>
           <a
             href="mailto:harrisonlee.3280@gmail.com"
             className="btn btn-secondary"
           >
-            Email Harry
+            Email
           </a>
         </div>
       </div>

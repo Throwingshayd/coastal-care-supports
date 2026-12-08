@@ -9,7 +9,7 @@ export function Contact() {
           <h1>Let’s talk about the support you need</h1>
           <p className="section-lead">
             Reach out about support for someone you care for in Warrnambool and
-            surrounds. Harry will talk through next steps.
+            surrounds. We’ll talk through next steps with our team.
           </p>
         </div>
       </header>
@@ -17,7 +17,7 @@ export function Contact() {
       <section className="section" aria-labelledby="contact-details">
         <div className="container contact-layout">
           <div>
-            <h2 id="contact-details">How to reach Harry</h2>
+            <h2 id="contact-details">How to reach us</h2>
             <ul className="contact-facts">
               <li>
                 <span>Phone</span>
@@ -38,7 +38,7 @@ export function Contact() {
                 <strong>Warrnambool and surrounds, Victoria</strong>
               </li>
               <li>
-                <span>Operator</span>
+                <span>Owner</span>
                 <strong>Harry Lee · Coastal Care Supports</strong>
               </li>
             </ul>
@@ -50,7 +50,7 @@ export function Contact() {
                 href="mailto:harrisonlee.3280@gmail.com"
                 className="btn btn-outline"
               >
-                Email Harry
+                Email us
               </a>
             </div>
           </div>

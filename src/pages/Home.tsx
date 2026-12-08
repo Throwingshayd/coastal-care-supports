@@ -26,7 +26,7 @@ export function Home() {
       <section className="section supports-band" aria-labelledby="supports-heading">
         <div className="container">
           <span className="eyebrow">Supports</span>
-          <h2 id="supports-heading">What Harry can help with</h2>
+          <h2 id="supports-heading">What we can help with</h2>
           <p className="section-lead">
             Practical local support for people who want to stay active,
             connected, and involved — especially through community and sport.
@@ -45,12 +45,12 @@ export function Home() {
       <section className="section about-band" aria-labelledby="about-heading">
         <div className="container about-band-grid">
           <div>
-            <span className="eyebrow">Harry’s approach</span>
+            <span className="eyebrow">Our approach</span>
             <h2 id="about-heading">Personal support, close to home</h2>
             <p className="section-lead">
-              Harry is passionate about helping people achieve personal goals,
-              build confidence, and live on their terms. A reliable, safe, and
-              trusted presence — genuine connections, not a big company.
+              Coastal Care Supports is a small local team of support workers.
+              We help people achieve personal goals, build confidence, and live
+              on their terms — with genuine connections, not a big-company feel.
             </p>
             <ol className="mission-compact" aria-label="Mission">
               {mission.map((item, index) => (
