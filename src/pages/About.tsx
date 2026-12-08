@@ -29,9 +29,9 @@ export function About() {
             <span className="eyebrow">About</span>
             <h1>Hi, I’m Harry</h1>
             <p className="section-lead">
-              Owner of Coastal Care Supports in Warrnambool and surrounds —
-              passionate about helping people achieve personal goals, build
-              confidence, and live fulfilling lives on their terms.
+              Owner of Coastal Care Supports in Warrnambool and surrounds. I
+              work alongside our support workers to help people achieve personal
+              goals, build confidence, and live fulfilling lives on their terms.
             </p>
           </div>
           <figure className="harry-portrait">
