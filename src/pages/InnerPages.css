@@ -1,0 +1,223 @@
+.inner-page {
+  padding-top: var(--header-height);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.plain-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.plain-list li {
+  padding-bottom: var(--space-md);
+  border-bottom: 2px solid rgba(43, 111, 140, 0.14);
+}
+
+.plain-list h3 {
+  margin-bottom: 0.4rem;
+}
+
+.note-block {
+  margin-top: var(--space-xl);
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+  background:
+    linear-gradient(160deg, rgba(232, 197, 71, 0.18), rgba(215, 235, 242, 0.35));
+}
+
+.note-block p {
+  margin-bottom: 0;
+  color: var(--color-text);
+}
+
+.prose-block {
+  max-width: 42rem;
+}
+
+.band-soft {
+  background:
+    radial-gradient(ellipse 60% 70% at 100% 0%, rgba(232, 197, 71, 0.14), transparent 55%),
+    rgba(43, 111, 140, 0.08);
+}
+
+.values-list {
+  margin-top: var(--space-lg);
+}
+
+.mission-list {
+  counter-reset: none;
+}
+
+.mission-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  margin-bottom: 0.55rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(43, 111, 140, 0.14);
+  color: var(--color-deep);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.about-hero {
+  display: grid;
+  gap: var(--space-lg);
+  align-items: end;
+}
+
+.harry-portrait {
+  margin: 0;
+  max-width: 11.5rem;
+}
+
+.harry-portrait img {
+  width: 11.25rem;
+  height: 11.25rem;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--color-sand-deep);
+  box-shadow: 0 14px 36px rgba(31, 78, 102, 0.18);
+}
+
+.harry-portrait figcaption {
+  margin-top: 0.65rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--color-sea);
+}
+
+.page-cta {
+  margin-top: 2rem;
+}
+
+.contact-layout {
+  display: grid;
+  gap: var(--space-xl);
+}
+
+.contact-facts {
+  list-style: none;
+  margin: var(--space-md) 0 var(--space-lg);
+  padding: 0;
+  display: grid;
+  gap: var(--space-md);
+}
+
+.contact-facts li {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.contact-facts span {
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--color-sea);
+}
+
+.contact-facts strong {
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--color-deep);
+}
+
+.contact-facts a {
+  text-decoration: none;
+}
+
+.contact-facts a:hover {
+  text-decoration: underline;
+}
+
+.footnote {
+  margin-bottom: var(--space-md);
+  font-size: 0.98rem;
+}
+
+.enquiry-form {
+  display: grid;
+  gap: var(--space-md);
+  max-width: 28rem;
+}
+
+.enquiry-form label {
+  display: grid;
+  gap: 0.45rem;
+  font-weight: 600;
+  color: var(--color-deep);
+}
+
+.enquiry-form input,
+.enquiry-form textarea {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.8rem 0.95rem;
+  border: 2px solid rgba(31, 78, 102, 0.22);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.82);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.enquiry-form textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.enquiry-form input:focus-visible,
+.enquiry-form textarea:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+  border-color: var(--color-sea);
+}
+
+.form-success {
+  padding: var(--space-md);
+  border-left: 4px solid var(--color-yellow);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  background: rgba(232, 197, 71, 0.18);
+  color: var(--color-text);
+}
+
+@media (min-width: 800px) {
+  .about-hero {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+
+  .values-list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-lg);
+  }
+
+  .values-list li {
+    border-bottom: 0;
+    padding-right: var(--space-md);
+  }
+}
+
+@media (min-width: 900px) {
+  .contact-layout {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}

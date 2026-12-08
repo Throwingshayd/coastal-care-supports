@@ -1,0 +1,207 @@
+.coastal-hero {
+  position: relative;
+  isolation: isolate;
+  min-height: min(100svh, 54rem);
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  color: var(--color-white);
+  background: #163d50;
+}
+
+.hero-sky {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  background:
+    radial-gradient(ellipse 65% 50% at 82% 14%, rgba(232, 197, 71, 0.34), transparent 58%),
+    radial-gradient(ellipse 48% 42% at 14% 22%, rgba(255, 255, 255, 0.16), transparent 62%),
+    radial-gradient(ellipse 40% 35% at 55% 8%, rgba(215, 235, 242, 0.18), transparent 55%),
+    linear-gradient(180deg, #3a86a0 0%, #2b6f8c 28%, #1f4e66 58%, #163d50 100%);
+}
+
+.hero-sky::after {
+  content: "";
+  position: absolute;
+  left: -8%;
+  right: -8%;
+  bottom: 18%;
+  height: 42%;
+  background:
+    radial-gradient(ellipse 35% 55% at 18% 70%, rgba(212, 196, 164, 0.22), transparent 70%),
+    radial-gradient(ellipse 40% 60% at 78% 65%, rgba(232, 197, 71, 0.12), transparent 72%);
+  opacity: 0.9;
+}
+
+.hero-whale {
+  position: absolute;
+  right: max(2%, 1rem);
+  top: 18%;
+  width: min(42vw, 22rem);
+  z-index: -2;
+  opacity: 0.14;
+  color: rgba(215, 235, 242, 0.95);
+  animation: whale-drift 18s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+.hero-whale-shape,
+.hero-whale-tail {
+  fill: currentColor;
+}
+
+.hero-sea {
+  position: absolute;
+  inset: auto 0 0;
+  height: 44%;
+  z-index: -2;
+  color: #1a5f78;
+}
+
+.hero-wave {
+  position: absolute;
+  left: -5%;
+  width: 110%;
+  height: 100%;
+  bottom: 0;
+}
+
+.hero-wave-back {
+  color: rgba(26, 95, 120, 0.78);
+  animation: wave-drift 14s ease-in-out infinite alternate;
+}
+
+.hero-wave-mid {
+  color: rgba(31, 78, 102, 0.9);
+  animation: wave-drift 11s ease-in-out infinite alternate-reverse;
+}
+
+.hero-wave-front {
+  color: #174558;
+  animation: wave-drift 9s ease-in-out infinite alternate;
+}
+
+.hero-shore {
+  position: absolute;
+  inset: auto 0 0;
+  height: 16%;
+  z-index: -1;
+  background:
+    linear-gradient(
+      180deg,
+      transparent 0%,
+      rgba(247, 237, 216, 0.22) 28%,
+      #e2d2b0 72%,
+      #d4c4a4 100%
+    );
+}
+
+.hero-content {
+  position: relative;
+  width: min(100% - 2rem, var(--max-width));
+  padding: calc(var(--header-height) + 4.5rem) 0 4.5rem;
+  max-width: 40rem;
+  margin-right: auto;
+  margin-left: max(1rem, calc((100% - var(--max-width)) / 2));
+}
+
+.hero-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 1.25rem;
+  animation: rise-in 900ms var(--ease-out) both;
+}
+
+.hero-brand-logo {
+  display: block;
+  width: clamp(7.5rem, 22vw, 11rem);
+  height: clamp(7.5rem, 22vw, 11rem);
+  margin-inline: auto;
+  object-fit: contain;
+  border-radius: 50%;
+  background: var(--color-sand);
+  flex-shrink: 0;
+  box-shadow: 0 12px 32px rgba(16, 40, 52, 0.28);
+}
+
+.hero-headline {
+  margin: 0 0 1rem;
+  max-width: 18ch;
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 2.9vw, 1.95rem);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  animation: rise-in 1000ms var(--ease-out) 80ms both;
+}
+
+.hero-lead {
+  margin: 0 0 1.6rem;
+  max-width: 36ch;
+  color: rgba(247, 243, 234, 0.94);
+  font-size: clamp(1.08rem, 2vw, 1.22rem);
+  animation: rise-in 1000ms var(--ease-out) 160ms both;
+}
+
+.hero-cta {
+  animation: rise-in 1000ms var(--ease-out) 240ms both;
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(1.1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes wave-drift {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-2.5%);
+  }
+}
+
+@keyframes whale-drift {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translate3d(-3%, 4%, 0) scale(1.03);
+  }
+}
+
+@media (min-width: 900px) {
+  .coastal-hero {
+    align-items: center;
+  }
+
+  .hero-content {
+    padding-top: calc(var(--header-height) + 2rem);
+    padding-bottom: 5rem;
+  }
+
+  .hero-sea {
+    height: 48%;
+  }
+
+  .hero-whale {
+    top: 16%;
+    right: 6%;
+    width: min(34vw, 24rem);
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-whale {
+    opacity: 0.1;
+    top: 12%;
+  }
+}
