@@ -143,16 +143,6 @@ p {
   margin-inline: auto;
 }
 
-.placeholder {
-  display: inline;
-  padding: 0.05em 0.35em;
-  border-radius: 0.25em;
-  background: rgba(232, 197, 71, 0.32);
-  color: var(--color-text);
-  font-style: italic;
-  font-weight: 500;
-}
-
 .btn {
   display: inline-flex;
   align-items: center;

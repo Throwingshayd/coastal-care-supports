@@ -67,13 +67,13 @@ export function Header({ variant = "hero" }: HeaderProps) {
               </li>
             ))}
           </ul>
-          <Link
-            to="/contact"
+          <a
+            href="tel:+61473907867"
             className="btn btn-primary nav-cta"
             onClick={() => setOpen(false)}
           >
-            Get in touch
-          </Link>
+            Call 0473 907 867
+          </a>
         </nav>
       </div>
     </header>

@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import { assetUrl } from "../assets";
 import "./CoastalHero.css";
 
@@ -58,29 +57,45 @@ export function CoastalHero() {
       <div className="hero-shore" aria-hidden="true" />
 
       <div className="container hero-content">
-        <p className="hero-brand" id="hero-heading">
+        <p className="hero-brand">
           <img
             src={assetUrl("assets/flyer-logo.jpg")}
-            alt="Coastal Care Supports"
+            alt=""
             className="hero-brand-logo"
-            width={120}
-            height={120}
+            width={96}
+            height={96}
           />
         </p>
-        <h2 className="hero-headline">
-          Support that feels like family, close to the Warrnambool coast.
-        </h2>
+        <p className="hero-kicker">
+          Disability support in Warrnambool &amp; surrounds
+        </p>
+        <h1 className="hero-headline" id="hero-heading">
+          Coastal Care Supports
+        </h1>
         <p className="hero-lead">
           Hi, I’m Harry — helping people stay active, connected, and involved in
-          community life, on their terms.
+          community life, on their terms. Support that feels like family.
         </p>
+        <ul className="hero-contact" aria-label="Contact Harry">
+          <li>
+            <a href="tel:+61473907867">0473 907 867</a>
+          </li>
+          <li>
+            <a href="mailto:harrisonlee.3280@gmail.com">
+              harrisonlee.3280@gmail.com
+            </a>
+          </li>
+        </ul>
         <div className="cta-group hero-cta">
-          <Link to="/contact" className="btn btn-primary">
-            Talk with Harry
-          </Link>
-          <Link to="/supports" className="btn btn-secondary">
-            Explore supports
-          </Link>
+          <a href="tel:+61473907867" className="btn btn-primary">
+            Call Harry
+          </a>
+          <a
+            href="mailto:harrisonlee.3280@gmail.com"
+            className="btn btn-secondary"
+          >
+            Email Harry
+          </a>
         </div>
       </div>
     </section>
